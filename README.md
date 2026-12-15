@@ -45,7 +45,7 @@ submission/
 │   ├── main_data.csv
 │   └── feature_importance.csv
 │
-├── ML_Helen_Patricia.ipynb
+├── ML_Helen-Patricia.ipynb
 ├── README.md
 └── requirements.txt
 ```
@@ -101,7 +101,7 @@ pip install -r requirements.txt
 
 Notebook dijalankan di **Google Colab**.
 1. Upload `hotel_bookings.csv` ke Google Drive.
-2. Buka `ML_Helen_Patricia.ipynb` di Colab.
+2. Buka `ML_Helen-Patricia.ipynb` di Colab.
 3. Sesuaikan `BASE_DIR` pada bagian Import dengan lokasi folder dataset di Google Drive.
 4. Jalankan semua sel (**Runtime → Run all**). Notebook akan menyimpan `main_data.csv` dan `feature_importance.csv` ke folder `dashboard/`.
 
