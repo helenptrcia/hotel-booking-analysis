@@ -3,7 +3,7 @@
 Proyek ini merupakan analisis data menggunakan **Hotel Booking Demand Dataset** untuk memahami pola pembatalan pemesanan, musim ramai dan sepi, perubahan harga, serta sumber pendapatan dua hotel di Portugal.  
 Hasil analisis disajikan dalam bentuk **Jupyter Notebook** dan **dashboard interaktif menggunakan Streamlit**.
 
-🔗 **Dashboard:** _(https://hotel-booking-analysis-gdgoc27.streamlit.app/)_
+🔗 **Dashboard:** _https://hotel-booking-analysis-gdgoc27.streamlit.app/_
 
 ---
 
