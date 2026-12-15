@@ -61,7 +61,7 @@ stayed = df[df["is_canceled"] == 0]
 
 # HEADER & KPI
 st.title("🏨 Hotel Booking Demand Dashboard")
-st.caption("From Data to Insight: ringkasan EDA dan analisis pembatalan pemesanan hotel")
+st.caption("From Data to Insight: Exploratory Data Analysis for Decision Making")
 
 c1, c2, c3, c4 = st.columns(4)
 c1.metric("Total Pemesanan", f"{len(df):,}")
